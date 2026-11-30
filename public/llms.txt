@@ -1,0 +1,34 @@
+# SitoOra
+
+> Agenzia italiana di sviluppo web, manutenzione siti e ottimizzazione SEO con sede a Roma e operatività da remoto in tutta Italia. Realizziamo siti web professionali a partire da 400€ e li portiamo online in 72 ore.
+
+SitoOra aiuta professionisti, studi e aziende locali a lanciare e far crescere la propria presenza digitale con codice moderno, prestazioni elevate, sicurezza HTTPS/SSL e posizionamento sui motori di ricerca Google e assistenti AI.
+
+## Servizi Principali
+
+- [Panoramica Servizi](https://sitoora.it/servizi): Hub completo di sviluppo web, manutenzione, SEO e soluzioni verticali.
+- [Realizzazione Siti Web](https://sitoora.it/servizi/realizzazione-siti-web): Sito web vetrina professionale a partire da 400€ online in 72 ore; siti business su misura su preventivo.
+- [Manutenzione Siti Web](https://sitoora.it/servizi/manutenzione-siti-web): Monitoraggio continuo 24/7, aggiornamenti, backup e piccole modifiche su preventivo.
+- [Ottimizzazione SEO](https://sitoora.it/servizi/ottimizzazione-seo): Audit tecnico, ottimizzazione on-page, velocità, Local SEO e visibilità AI Search su preventivo.
+
+## Soluzioni per Settore
+
+- [Siti Web per Personal Trainer](https://sitoora.it/settori/siti-web-personal-trainer): Siti e landing page per fitness coach, con pacchetti, prenotazioni e pagamenti integrabili.
+- [Siti Web per Studi Dentistici](https://sitoora.it/settori/siti-web-dentisti): Siti professionali per dentisti e cliniche odontoiatriche con prestazioni, team medico e richiesta visita.
+- [Siti Web per Centri Estetici](https://sitoora.it/settori/siti-web-centri-estetici): Siti eleganti per saloni beauty e spa con listino trattamenti e prenotazione rapida WhatsApp.
+- [Siti Web per NCC e Transfer](https://sitoora.it/settori/siti-web-ncc): Siti per noleggio con conducente orientati a preventivi immediati e SEO locale.
+
+## Area Geografica e Portfolio
+
+- [Realizzazione Siti Web Roma](https://sitoora.it/realizzazione-siti-web-roma): Servizio dedicato a Roma e Lazio, con operatività in tutta Italia.
+- [Portfolio Progetti](https://sitoora.it/portfolio): Siti live (Mia Personal Trainer Boutique, Metodo Tour Digitale, Mastef NCC Roma, Canyoning Italy, Only Wood Lake Como) e mockup settoriali.
+- [Come Funziona](https://sitoora.it/come-funziona): Il nostro metodo di lavoro in 6 step dalla chiamata di allineamento al deploy.
+- [Chi Siamo](https://sitoora.it/chi-siamo): Il team SitoOra, missione e approccio pratico.
+
+## Contatti e Documentazione Completa
+
+- [Contatti e Preventivo](https://sitoora.it/contatti): Modulo preventivo, email, telefono e WhatsApp.
+- [Documentazione Completa per LLM](https://sitoora.it/llms-full.txt): Versione estesa con prezzi, FAQ, specifiche e portfolio dettagliato.
+- Email: info@sitoora.it
+- Telefono / WhatsApp: +39 331 734 9165
+- Sede: Roma, Italia (Operativi in tutta Italia)

@@ -1,8 +1,12 @@
 
-export const metadata = {
-  title: "Informativa sulla Privacy | SitoOra",
-  description: "L'informativa sulla privacy di SitoOra. Scopri come proteggiamo e gestiamo i tuoi dati.",
-};
+import { buildPageMetadata } from "@/lib/site-config";
+
+export const metadata = buildPageMetadata({
+  title: "Informativa sulla Privacy",
+  description:
+    "L'informativa sulla privacy di SitoOra. Scopri come proteggiamo e gestiamo i tuoi dati.",
+  path: "/privacy",
+});
 
 export default function PrivacyPolicy() {
   return (
@@ -32,7 +36,7 @@ export default function PrivacyPolicy() {
                 Benvenuti su <strong>SitoOra</strong>. La vostra privacy è importante per noi. Questa Informativa sulla Privacy spiega come raccogliamo, utilizziamo, divulghiamo e proteggiamo le vostre informazioni quando visitate il nostro sito web o utilizzate i nostri servizi di sviluppo web.
               </p>
               <p>
-                Vi preghiamo di leggere attentamente questa informativa. Se non siete d'accordo con i termini di questa informativa sulla privacy, vi preghiamo di non accedere al sito o utilizzare i nostri servizi.
+                Vi preghiamo di leggere attentamente questa informativa. Se non siete d&apos;accordo con i termini di questa informativa sulla privacy, vi preghiamo di non accedere al sito o utilizzare i nostri servizi.
               </p>
             </section>
 
@@ -59,14 +63,14 @@ export default function PrivacyPolicy() {
             <section className="mb-10">
               <h2 className="text-2xl font-bold mb-4 text-white">4. Sicurezza dei Dati</h2>
               <p>
-                La sicurezza dei vostri dati personali è importante per noi, ma ricordate che nessun metodo di trasmissione su Internet o metodo di archiviazione elettronica è sicuro al 100%. Sebbene ci sforziamo di utilizzare mezzi commercialmente accettabili per proteggere i vostri dati personali (inclusa la crittografia e l'uso di connessioni HTTPS), non possiamo garantirne l'assoluta sicurezza.
+                La sicurezza dei vostri dati personali è importante per noi, ma ricordate che nessun metodo di trasmissione su Internet o metodo di archiviazione elettronica è sicuro al 100%. Sebbene ci sforziamo di utilizzare mezzi commercialmente accettabili per proteggere i vostri dati personali (inclusa la crittografia e l&apos;uso di connessioni HTTPS), non possiamo garantirne l&apos;assoluta sicurezza.
               </p>
             </section>
 
             <section className="mb-10">
               <h2 className="text-2xl font-bold mb-4 text-white">5. Cookie e Tecnologie di Tracciamento</h2>
               <p>
-                Utilizziamo cookie e tecnologie di tracciamento simili (come web beacon e pixel) per tracciare l'attività sul nostro servizio e conservare determinate informazioni. I cookie sono file con una piccola quantità di dati che possono includere un identificatore univoco anonimo.
+                Utilizziamo cookie e tecnologie di tracciamento simili (come web beacon e pixel) per tracciare l&apos;attività sul nostro servizio e conservare determinate informazioni. I cookie sono file con una piccola quantità di dati che possono includere un identificatore univoco anonimo.
               </p>
               <p>
                 Potete indicare al vostro browser di rifiutare tutti i cookie o di indicare quando viene inviato un cookie. Tuttavia, se non accettate i cookie, potreste non essere in grado di utilizzare alcune porzioni del nostro servizio.

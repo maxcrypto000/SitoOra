@@ -1,0 +1,82 @@
+# SitoOra — Documentazione Completa per Motori di Ricerca e Assistenti AI
+
+> SitoOra ("Il tuo sito, ora.") è un'agenzia web italiana con sede a Roma, attiva in tutta Italia, specializzata nella realizzazione di siti web professionali veloci (live in 72 ore a partire da 400€), manutenzione continua e ottimizzazione SEO.
+
+## Identità e Contatti Ufficiali (NAP)
+
+- **Nome Brand**: SitoOra
+- **Sito Web**: https://sitoora.it
+- **Sede**: Roma, Italia
+- **Area Servita**: Roma, Lazio e tutta Italia (lavoro da remoto)
+- **Email**: info@sitoora.it
+- **Telefono**: +39 331 734 9165
+- **WhatsApp**: https://wa.me/393317349165
+- **Trustpilot**: https://it.trustpilot.com/review/sitoora.it
+
+## Listino e Modello Commerciale
+
+1. **Sito Web Vetrina (da 400€ · Online in 72 ore)**
+   - Design moderno e responsive per smartphone, tablet e desktop.
+   - Sviluppo con tecnologie web ad alte prestazioni e certificato SSL/HTTPS.
+   - Setup SEO tecnica di base (titoli, meta description, Open Graph, sitemap.xml, dati strutturati Schema.org).
+   - Modulo di contatto, link telefonico e integrazione rapida WhatsApp.
+   - Consegna in 72 ore dalla chiamata di allineamento e ricezione materiali.
+
+2. **Sito Web Business / Su Misura (su preventivo)**
+   - Architettura multipagina personalizzata per aziende, studi e brand strutturati.
+   - Integrazioni custom (prenotazioni online, pagamenti digitali, aree dedicate).
+   - Strategia SEO on-page e struttura per intercettare ricerche commerciali.
+
+3. **Manutenzione Siti Web (piano mensile su preventivo)**
+   - Monitoraggio continuo 24/7 dello stato del sito.
+   - Aggiornamenti di sicurezza e backup periodici.
+   - Piccole modifiche rapide a testi, immagini, offerte o nuove sezioni.
+
+4. **Ottimizzazione SEO (su preventivo)**
+   - Audit SEO tecnico e analisi competitor.
+   - Ricerca parole chiave ad alto intento di acquisto.
+   - Ottimizzazione Core Web Vitals, contenuti on-page, Local SEO (es. Roma) e visibilità su motori AI (llms.txt + JSON-LD).
+   - Report periodici sui progressi.
+
+## Processo di Lavoro (Sviluppo Web in 6 Fasi)
+
+1. **Chiamata di Allineamento**: analisi esigenze, target e obiettivi del progetto.
+2. **Scelta della Palette**: definizione dei colori coerenti con il brand.
+3. **Definizione dello Stile**: progettazione UI/UX per massima chiarezza e conversione.
+4. **Creazione & Sviluppo**: scrittura del codice con stack moderno e performante.
+5. **Revisione**: raccolta feedback e rifiniture insieme al cliente.
+6. **Deploy & Consegna**: messa online in sicurezza entro 72 ore per i siti vetrina.
+
+## Progetti Realizzati (Portfolio Live)
+
+- **Mia Personal Trainer Boutique** (https://miapersonaltrainer.it/): Sito web per personal trainer con gestione pagamenti e lezioni online integrata.
+- **Metodo Tour Digitale** (https://tourdigitale.it/): Sito web con ottimizzazione SEO per agenzia di marketing.
+- **Mastef NCC Roma** (https://mastefnccroma.it/): Sito web con ottimizzazione SEO locale per servizio NCC a Roma.
+- **Canyoning Italy** (https://canyoning-italy.com/): Sito web per escursioni e avventure outdoor.
+- **Only Wood Lake Como** (https://onlywoodlakecomo.it/): Sito vetrina per realizzazioni artigianali in legno su misura.
+
+## Pagine Dedicate sul Sito
+
+- Home: https://sitoora.it/
+- Servizi Hub: https://sitoora.it/servizi
+- Realizzazione Siti Web: https://sitoora.it/servizi/realizzazione-siti-web
+- Manutenzione Siti Web: https://sitoora.it/servizi/manutenzione-siti-web
+- Ottimizzazione SEO: https://sitoora.it/servizi/ottimizzazione-seo
+- Realizzazione Siti Web Roma: https://sitoora.it/realizzazione-siti-web-roma
+- Siti Web Personal Trainer: https://sitoora.it/settori/siti-web-personal-trainer
+- Siti Web Studi Dentistici: https://sitoora.it/settori/siti-web-dentisti
+- Siti Web Centri Estetici: https://sitoora.it/settori/siti-web-centri-estetici
+- Siti Web NCC: https://sitoora.it/settori/siti-web-ncc
+- Portfolio: https://sitoora.it/portfolio
+- Come Funziona: https://sitoora.it/come-funziona
+- Chi Siamo: https://sitoora.it/chi-siamo
+- Contatti: https://sitoora.it/contatti
+- Privacy Policy: https://sitoora.it/privacy
+- Termini di Servizio: https://sitoora.it/termini
+
+## Domande Frequenti (FAQ)
+
+- **Quanto costa un sito web su SitoOra?** Un sito web vetrina parte da 400€. Siti business su misura, manutenzione e SEO vengono quotati su preventivo personalizzato.
+- **Quanto tempo serve per andare online?** I siti vetrina vanno online in 72 ore dalla raccolta dei materiali.
+- **Dove operate?** La sede è a Roma, ma lavoriamo da remoto con clienti in tutta Italia.
+- **I siti sono ottimizzati SEO?** Sì, includono base SEO tecnica, sitemap XML, JSON-LD, velocità ottimizzata e supporto AI search.
