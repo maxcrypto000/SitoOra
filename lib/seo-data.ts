@@ -123,6 +123,17 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     isLive: true,
   },
   {
+    title: "Selvaggio Blu Sardegna",
+    description:
+      "Sito web con ottimizzazione SEO per spedizioni guidate lungo il Selvaggio Blu in Sardegna con Guide Alpine UIAGM e logistica completa.",
+    link: "https://selvaggio-blu.org/",
+    image: "/SelvaggioBlu.webp",
+    imageAlt:
+      "Anteprima sito web Selvaggio Blu Sardegna per spedizioni e trekking guidati",
+    type: "Sito Live",
+    isLive: true,
+  },
+  {
     title: "Centro Estetico",
     description:
       "Design moderno e orientato alla prenotazione trattamenti per salone di bellezza.",

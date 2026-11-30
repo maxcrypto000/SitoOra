@@ -21,7 +21,7 @@ SitoOra aiuta professionisti, studi e aziende locali a lanciare e far crescere l
 ## Area Geografica e Portfolio
 
 - [Realizzazione Siti Web Roma](https://sitoora.it/realizzazione-siti-web-roma): Servizio dedicato a Roma e Lazio, con operatività in tutta Italia.
-- [Portfolio Progetti](https://sitoora.it/portfolio): Siti live (Mia Personal Trainer Boutique, Metodo Tour Digitale, Mastef NCC Roma, Canyoning Italy, Only Wood Lake Como) e mockup settoriali.
+- [Portfolio Progetti](https://sitoora.it/portfolio): Siti live (Mia Personal Trainer Boutique, Metodo Tour Digitale, Mastef NCC Roma, Canyoning Italy, Only Wood Lake Como, Selvaggio Blu Sardegna) e mockup settoriali.
 - [Come Funziona](https://sitoora.it/come-funziona): Il nostro metodo di lavoro in 6 step dalla chiamata di allineamento al deploy.
 - [Chi Siamo](https://sitoora.it/chi-siamo): Il team SitoOra, missione e approccio pratico.
 
